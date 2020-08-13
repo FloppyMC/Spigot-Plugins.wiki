@@ -1,1 +1,1 @@
-Welcome to the Spigot-Plugins wiki!
+FloppyMC's Spigot Plugins folder!
